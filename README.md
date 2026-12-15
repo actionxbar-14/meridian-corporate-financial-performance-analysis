@@ -205,8 +205,15 @@ The project follows a structured data modelling approach to support accurate fin
 - Fact_Banking_Monthly
 
 **Dimension Tables:**
-- Dim_date
+- Dim_Branch
 - Dim_Client
+- Dim_date
+- Dim_Product
+
+**Others:**
+- Z_Measures
+- Proftiability_bridge
+
 
 ### Data Modelling Implementation
 
