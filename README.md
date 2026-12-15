@@ -73,7 +73,7 @@ Provides insights into corporate banking profitability and financial performance
 - Evaluate profitability trends.
 - Compare financial performance across reporting periods.
 
-![Profitability Dashboard](datasets/Dashboard_Images/Profitability.png)
+
 
 ### 2. Facility Details Dashboard
 
@@ -86,7 +86,6 @@ Provides detailed insights into corporate banking facilities and loan exposure.
 - Monitor credit risk and overdue exposure.
 - Analyze facility-level financial performance.
 
-![Facility Details Dashboard](datasets/Dashboard_Images/Facility_details.png)
 
 
 ### 3. Client Summary Dashboard
@@ -101,7 +100,6 @@ Provides a consolidated view of client-level financial performance and banking r
 - Support client-level business decisions.
 
 
-![Client Summary Dashboard](datasets/Dashboard_Images/Client_details.png)
 
 ---
 
@@ -120,7 +118,7 @@ Focuses on financial performance, income generation, and profitability analysis.
 - Operating Expenses and Net Profit.
 - Profitability trends and period-based comparisons.
 
-![Profitability Dashboard](Dashboard_screenshots/dashboard_1.png)
+![Profitability Dashboard](datasets/Dashboard_Images/Profitability.png)
 
 ### 2. Facility Details Dashboard
 
@@ -133,7 +131,8 @@ Provides a detailed overview of corporate banking facilities and their utilizati
 - Loan Exposure and Outstanding Balances.
 - Credit Risk and Overdue Monitoring.
 
-![Facility Details Dashboard](Dashboard_screenshots/dashboard_2.png)
+
+![Facility Details Dashboard](datasets/Dashboard_Images/Facility_details.png)
 
 ### 3. Client Summary Dashboard
 
@@ -146,7 +145,8 @@ Provides a consolidated overview of client-level financial performance and banki
 - Client-level Risk Exposure.
 - Financial Performance and Portfolio Insights.
 
-![Client Summary Dashboard](Dashboard_screenshots/dashboard_3.png)
+
+![Client Summary Dashboard](datasets/Dashboard_Images/Client_details.png)
 
 ---
 
